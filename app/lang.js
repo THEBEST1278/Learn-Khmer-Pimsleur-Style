@@ -48,7 +48,7 @@
           if (g[w] == null && typeof console !== 'undefined') console.warn('no guide for', w);
           return g[w] ?? '?';
         })
-        .replace(/។/g, '.').replace(/([^.!?,…]) +(?=\S)/g, '$1, ').replace(/\u200B+/g, ' ');
+        .replace(/។/g, '.').replace(/៖/g, ':').replace(/([^.:!?,…]) +(?=\S)/g, '$1, ').replace(/\u200B+/g, ' ');
     },
 
     // Every "from the end" piece of a text, the whole text first: cut at the word breaks, never inside.

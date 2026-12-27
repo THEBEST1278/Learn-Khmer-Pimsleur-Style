@@ -957,8 +957,8 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `dfd5bff7f5` | ខ្ញុំ​អធិស្ឋាន​សម្រាប់​អ្នក។ | khnyom a-thit-thaan som-rap neak. | A message from Grandma: I'm praying for you. |  |
 | `5576517b65` | ឆាប់​ជា​ណា! សូម​ព្រះជាម្ចាស់​ប្រទានពរ​អ្នក! | chhap chia naa! sohm preah-chia-m'chah praw-tian-paw neak! | A message from Grandma: Get well soon. God bless you! |  |
 | `055d69a6e7` | ថ្ងៃ​មួយ បុប្ផា​ទៅ​ផ្សារ។ | th'ngai muay, bop-phaa tov phsaa. | The lost wallet: One day Bopha went to the market. |  |
-| `9ec19cc16a` | ស្រាប់តែ​គាត់​និយាយ​ថា៖ "កាបូប​ខ្ញុំ​នៅ​ឯណា?" | srap-tae koat ni-yeay thaa៖, "kaa-bohp khnyom nov ae-naa?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `9ec19cc16a` | ស្រាប់តែ​គាត់​និយាយ​ថា៖ "កាបូប​ខ្ញុំ​នៅ​ឯណា?" | srap-tae koat ni-yeay thaa: "kaa-bohp khnyom nov ae-naa?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
 | `92a3ddfc94` | គាត់​បារម្ភ​ណាស់។ | koat baa-rom nah. | The lost wallet: She was very worried. |  |
-| `3a2cb599f4` | បុរស​ម្នាក់​និយាយ​ថា៖ "នេះ​ជា​កាបូប​របស់​អ្នក​មែន​ទេ?" | bo-roh m'neak ni-yeay thaa៖, "nih chia kaa-bohp raw-bawh neak maen tay?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `3a2cb599f4` | បុរស​ម្នាក់​និយាយ​ថា៖ "នេះ​ជា​កាបូប​របស់​អ្នក​មែន​ទេ?" | bo-roh m'neak ni-yeay thaa: "nih chia kaa-bohp raw-bawh neak maen tay?" | The lost wallet: A man said: “Is this your wallet?” |  |
 | `6454dce3a2` | "ចាស! អរគុណ!" បុប្ផា​និយាយ។ | "chaah! aw-kun!", bop-phaa ni-yeay. | The lost wallet: “Yes! Thank you!” said Bopha. |  |
 | `1d43fae8cf` | ចុងក្រោយ គាត់​សប្បាយចិត្ត។ "អរព្រះគុណ​ព្រះជាម្ចាស់!" | chong-kraoy, koat sa-baay-chet. "aw-preah-kun preah-chia-m'chah!" | The lost wallet: In the end she was happy. “Thank God!” |  |
