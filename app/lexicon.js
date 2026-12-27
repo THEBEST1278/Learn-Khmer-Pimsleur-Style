@@ -419,3 +419,22 @@ return {
   "ឱសថស្ថាន": L("pharmacy", ["pharmacy"]),
 };
 })();
+
+// Words of the short texts (texts.js).
+Object.assign(window.LEXICON, {
+  "គេង": { en: "to sleep", match: ["sleep"] },
+  "ឱ្យ": { en: "to give; so that it is", match: [] },
+  "ឆាប់": { en: "soon, quickly", match: ["soon"] },
+  "យឺត": { en: "slow, late", match: ["late"] },
+  "ហាង": { en: "a shop", match: [] },
+  "បុរស": { en: "a man", match: ["a man"] },
+  "ម្នាក់": { en: "one person", match: [] },
+  "ចុងក្រោយ": { en: "at the end, finally", match: ["end"] },
+  "ទឹកដោះគោ": { en: "milk", match: ["milk"] },
+  "នំប៉័ង": { en: "bread", match: ["bread"] },
+  "ពងមាន់": { en: "eggs (chicken eggs)", match: ["eggs"] },
+  "ប៉េងប៉ោះ": { en: "tomato", match: [] },
+  "បិទ": { en: "to close, closed", match: ["closed"] },
+  "ច្រក": { en: "a way through, a passage", match: [] },
+  "សារមន្ទីរ": { en: "museum", match: ["museum"] },
+});

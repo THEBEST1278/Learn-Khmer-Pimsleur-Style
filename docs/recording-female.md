@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 741 recorded so far.
+For a woman: these are the forms a woman says. 0 of 772 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -926,3 +926,39 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `521fa00a08` | ក្រ | kraw | name of ◌្រ (letter) |  |
 | `6be0514e83` | តិចៗ | tech-tech | name of ៗ (letter) |  |
 | `00349530f8` | យឺតៗ | yeut-yeut | example for ៗ: slowly |  |
+
+## Short texts
+
+| File name | Khmer | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `bbe01f1e80` | បើក | baeuk | Signs in town: Open |  |
+| `65e06cc65b` | ថ្ងៃនេះ​បិទ | th'ngai-nih bet | Signs in town: Closed today |  |
+| `f10e191113` | ច្រក​ចេញ | chrawk chenh | Signs in town: Exit |  |
+| `f6a942e8e3` | បន្ទប់ទឹក | bon-tup-teuk | Signs in town: Toilet |  |
+| `2a8f72dd75` | សួស្តី! ខ្ញុំ​ឈ្មោះ​សុខា។ | suas-dey! khnyom chhmuah so-khaa. | Sokha introduces herself: Hello! My name is Sokha. |  |
+| `c9865ed5a3` | ខ្ញុំ​អាយុ​សាមសិប។ ខ្ញុំ​ជា​គ្រូ។ | khnyom aa-yu saam-sep. khnyom chia kroo. | Sokha introduces herself: I'm thirty, and I'm a teacher. |  |
+| `b8222c41e8` | ខ្ញុំ​រៀបការ​ហើយ។ ខ្ញុំ​មាន​កូន​ពីរ​នាក់។ | khnyom riap-kaa haeuy. khnyom mian kohn pee neak. | Sokha introduces herself: I'm married and I have two children. |  |
+| `bbb2634874` | ខ្ញុំ​ចូលចិត្ត​ស្តាប់​ចម្រៀង។ | khnyom chohl-chet s'dap chom-riang. | Sokha introduces herself: I like music. |  |
+| `d946120c06` | សូម​ទៅ​ផ្សារ។ | sohm tov phsaa. | A shopping list: Please go to the market. |  |
+| `78514c1120` | យើង​ត្រូវការ​នំប៉័ង ទឹកដោះគោ និង​ពងមាន់។ | yeung trauv-kaa num-pang, teuk-dawh-koh, ning pong-moan. | A shopping list: We need bread, milk and eggs. |  |
+| `7312679be6` | និង​ប៉េងប៉ោះ​មួយ​គីឡូ។ | ning peng-pah muay kee-loh. | A shopping list: And a kilo of tomatoes. |  |
+| `43ab7daa2a` | កុំ​ទិញ​ត្រី ថ្លៃ​ពេក។ | kom tenh trey, thlay payk. | A shopping list: Don't buy fish: it's too expensive. |  |
+| `aa384830d1` | អរគុណ! ជួប​គ្នា​ពេលល្ងាច។ | aw-kun! chuap knia pehl-l'ngiach. | A shopping list: Thank you! See you this evening. |  |
+| `553871f636` | សួស្តី! ឥឡូវនេះ​ខ្ញុំ​នៅ​សៀមរាប។ | suas-dey! ey-lov-nih khnyom nov siam-riap. | A message from Siem Reap: Hi! I'm in Siem Reap now. |  |
+| `e7b5ecadca` | ខ្ញុំ​មក​ទីនេះ​ជា​លើកដំបូង ស្អាត​ណាស់។ | khnyom mawk tee-nih chia leuk-dom-bohng, s'aat nah. | A message from Siem Reap: This is my first time here, and it's very beautiful. |  |
+| `a868ec9bf2` | ម្សិលមិញ​ខ្ញុំ​ទៅ​សារមន្ទីរ។ | m'sel-minh khnyom tov saa-ra-mun-tee. | A message from Siem Reap: Yesterday I went to the museum. |  |
+| `bca09c4672` | ម្ហូប​ឆ្ងាញ់​ណាស់ ហើយ​ថោក។ | m'hohp chhnganh nah, haeuy thaok. | A message from Siem Reap: The food is very good, and it's cheap. |  |
+| `bfbd907dc7` | ថ្ងៃស្អែក​ភ្លៀង ដូច្នេះ​ខ្ញុំ​នៅ​សណ្ឋាគារ។ | th'ngai-s'aek phliang, dohch-neh khnyom nov son-thaa-kia. | A message from Siem Reap: Tomorrow it will rain, so I'm staying at the hotel. |  |
+| `fdcca61118` | ខ្ញុំ​នឹក​អ្នក! | khnyom neuk neak! | A message from Siem Reap: I miss you! |  |
+| `d0ddf155a1` | សួស្តី​កូន! ថ្ងៃនេះ​សុខសប្បាយ​ទេ? | suas-dey kohn! th'ngai-nih sok-sa-baay tay? | A message from Grandma: Hello, my dear! How are you today? |  |
+| `a08a3965bc` | ម្តាយ​និយាយ​ថា អ្នក​ក្តៅខ្លួន។ | m'daay ni-yeay thaa, neak k'dao-khluan. | A message from Grandma: Your mum says you have a fever. |  |
+| `27508c38d0` | ញ៉ាំ​តែ ហើយ​គេង​ឱ្យ​ច្រើន។ | nyam tae, haeuy keng aoy chraeun. | A message from Grandma: Drink tea and sleep a lot. |  |
+| `9b1bfd76e4` | ថ្ងៃស្អែក​កុំ​ទៅ​ធ្វើការ។ | th'ngai-s'aek kom tov thveu-kaa. | A message from Grandma: Don't go to work tomorrow. |  |
+| `dfd5bff7f5` | ខ្ញុំ​អធិស្ឋាន​សម្រាប់​អ្នក។ | khnyom a-thit-thaan som-rap neak. | A message from Grandma: I'm praying for you. |  |
+| `5576517b65` | ឆាប់​ជា​ណា! សូម​ព្រះជាម្ចាស់​ប្រទានពរ​អ្នក! | chhap chia naa! sohm preah-chia-m'chah praw-tian-paw neak! | A message from Grandma: Get well soon. God bless you! |  |
+| `055d69a6e7` | ថ្ងៃ​មួយ បុប្ផា​ទៅ​ផ្សារ។ | th'ngai muay, bop-phaa tov phsaa. | The lost wallet: One day Bopha went to the market. |  |
+| `9ec19cc16a` | ស្រាប់តែ​គាត់​និយាយ​ថា៖ "កាបូប​ខ្ញុំ​នៅ​ឯណា?" | srap-tae koat ni-yeay thaa៖, "kaa-bohp khnyom nov ae-naa?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `92a3ddfc94` | គាត់​បារម្ភ​ណាស់។ | koat baa-rom nah. | The lost wallet: She was very worried. |  |
+| `3a2cb599f4` | បុរស​ម្នាក់​និយាយ​ថា៖ "នេះ​ជា​កាបូប​របស់​អ្នក​មែន​ទេ?" | bo-roh m'neak ni-yeay thaa៖, "nih chia kaa-bohp raw-bawh neak maen tay?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `6454dce3a2` | "ចាស! អរគុណ!" បុប្ផា​និយាយ។ | "chaah! aw-kun!", bop-phaa ni-yeay. | The lost wallet: “Yes! Thank you!” said Bopha. |  |
+| `1d43fae8cf` | ចុងក្រោយ គាត់​សប្បាយចិត្ត។ "អរព្រះគុណ​ព្រះជាម្ចាស់!" | chong-kraoy, koat sa-baay-chet. "aw-preah-kun preah-chia-m'chah!" | The lost wallet: In the end she was happy. “Thank God!” |  |

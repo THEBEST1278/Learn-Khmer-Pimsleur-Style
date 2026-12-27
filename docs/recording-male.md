@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 741 recorded so far.
+For a man: these are the forms a man says. 0 of 756 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -926,3 +926,23 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `521fa00a08` | ក្រ | kraw | name of ◌្រ (letter) |  |
 | `6be0514e83` | តិចៗ | tech-tech | name of ៗ (letter) |  |
 | `00349530f8` | យឺតៗ | yeut-yeut | example for ៗ: slowly |  |
+
+## Short texts
+
+| File name | Khmer | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `bbe01f1e80` | បើក | baeuk | Signs in town: Open |  |
+| `65e06cc65b` | ថ្ងៃនេះ​បិទ | th'ngai-nih bet | Signs in town: Closed today |  |
+| `f10e191113` | ច្រក​ចេញ | chrawk chenh | Signs in town: Exit |  |
+| `f6a942e8e3` | បន្ទប់ទឹក | bon-tup-teuk | Signs in town: Toilet |  |
+| `9c0dc37554` | សួស្តី! សុំទោស ខ្ញុំ​មក​យឺត។ | suas-dey! som-toh, khnyom mawk yeut. | A friend who's late: Hi! Sorry, I'm late. |  |
+| `728576e05c` | ភ្លៀង​ខ្លាំង​ណាស់។ | phliang khlang nah. | A friend who's late: It's raining a lot. |  |
+| `9653da0109` | ខ្ញុំ​នៅ​លើ​ឡានក្រុង។ | khnyom nov leu laan-krong. | A friend who's late: I'm on the bus. |  |
+| `81ccc1188b` | ដប់​នាទី​ទៀត ខ្ញុំ​ទៅ​ដល់​ហាង​កាហ្វេ។ | dop nia-tee tiat, khnyom tov dol haang kaa-fay. | A friend who's late: I'll be at the café in ten minutes. |  |
+| `5bb703757d` | ខ្ញុំ​ឃ្លាន​ណាស់! ជួប​គ្នា​ពេលក្រោយ! | khnyom khlian nah! chuap knia pehl-kraoy! | A friend who's late: I'm very hungry! See you soon! |  |
+| `055d69a6e7` | ថ្ងៃ​មួយ បុប្ផា​ទៅ​ផ្សារ។ | th'ngai muay, bop-phaa tov phsaa. | The lost wallet: One day Bopha went to the market. |  |
+| `9ec19cc16a` | ស្រាប់តែ​គាត់​និយាយ​ថា៖ "កាបូប​ខ្ញុំ​នៅ​ឯណា?" | srap-tae koat ni-yeay thaa៖, "kaa-bohp khnyom nov ae-naa?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `92a3ddfc94` | គាត់​បារម្ភ​ណាស់។ | koat baa-rom nah. | The lost wallet: She was very worried. |  |
+| `3a2cb599f4` | បុរស​ម្នាក់​និយាយ​ថា៖ "នេះ​ជា​កាបូប​របស់​អ្នក​មែន​ទេ?" | bo-roh m'neak ni-yeay thaa៖, "nih chia kaa-bohp raw-bawh neak maen tay?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `6454dce3a2` | "ចាស! អរគុណ!" បុប្ផា​និយាយ។ | "chaah! aw-kun!", bop-phaa ni-yeay. | The lost wallet: “Yes! Thank you!” said Bopha. |  |
+| `1d43fae8cf` | ចុងក្រោយ គាត់​សប្បាយចិត្ត។ "អរព្រះគុណ​ព្រះជាម្ចាស់!" | chong-kraoy, koat sa-baay-chet. "aw-preah-kun preah-chia-m'chah!" | The lost wallet: In the end she was happy. “Thank God!” |  |
